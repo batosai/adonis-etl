@@ -42,9 +42,9 @@
     "@adonisjs/lucid": "^21.8.2",
     "@adonisjs/prettier-config": "^1.5.0",
     "@adonisjs/tsconfig": "^1.4.1",
-    "@types/node": "^24.13.2",
+    "@types/node": "^24.19.4",
     "del-cli": "^7.0.0",
-    "prettier": "^3.9.4",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3"
   },
   "prettier": "@adonisjs/prettier-config",
