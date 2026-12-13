@@ -1,9 +1,26 @@
-# @jrmc/adonis-etl
+<p align="center">
+  <a href="#installation">
+    <img src="./jrmc.svg" alt="JRMC logo" width="96" height="96">
+  </a>
+</p>
 
-[![npm version](https://badge.fury.io/js/%40jrmc%2Fadonis-etl.svg)](https://badge.fury.io/js/%40jrmc%2Fadonis-etl)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<h1 align="center">Adonis ETL</h1>
 
-AdonisJS ETL skaffold commands package - Generate ETL (Extract, Transform, Load) components for your AdonisJS applications.
+<p align="center">
+  Generate source, transform, and destination classes for AdonisJS ETL pipelines with the <code>make:etl</code> command.
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@jrmc/adonis-etl"><img src="https://img.shields.io/npm/v/@jrmc/adonis-etl" alt="npm version"></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/node/v/@jrmc/adonis-etl" alt="Node.js version"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/npm/l/@jrmc/adonis-etl" alt="License"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#agent-skill">Agent Skill</a>
+</p>
 
 ## Features
 
@@ -270,8 +287,20 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Changelog
 
+### 1.0.4
+- Fixed stub path resolution for `make:etl` on AdonisJS 7.
+- Declared Node.js 20.12.0 as the minimum supported version.
+- Updated development tooling to AdonisJS 7 and TypeScript 6 and configured releases with `release-it`.
+
+### 1.0.3
+- Added the `adonis-etl` agent skill with ETL recipes.
+- Updated the `@jrmc/etl` dependency to `^1.0.2`.
+
 ### 1.0.2
 - Fix: Corrected naming convention for classes
+
+### 1.0.1
+- Changed the npm publish tag from `alpha` to `latest` for stable releases.
 
 ### 1.0.0
 - Initial release
